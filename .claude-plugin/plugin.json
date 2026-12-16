@@ -1,0 +1,20 @@
+{
+  "name": "airside",
+  "displayName": "Airside",
+  "version": "0.1.0",
+  "description": "Cloud environments for your agents: fresh Linux machines Claude drives over MCP, plus a skill that fans a task out across subagents, one environment and one pull request per part.",
+  "author": {
+    "name": "BLOXSO.ME LTD",
+    "email": "support@airside.sh",
+    "url": "https://airside.sh"
+  },
+  "homepage": "https://airside.sh",
+  "repository": "https://github.com/bloxso-me/airside-plugin",
+  "license": "MIT",
+  "keywords": ["cloud", "environments", "sandbox", "subagents", "parallel", "fan-out", "mcp"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/bloxso-me/airside-plugin#readme",
+  "supportUrl": "https://airside.sh/support",
+  "privacyPolicyUrl": "https://airside.sh/privacy",
+  "termsOfServiceUrl": "https://airside.sh/terms"
+}

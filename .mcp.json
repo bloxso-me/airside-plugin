@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "airside": {
+      "type": "http",
+      "url": "https://airside.sh/mcp"
+    }
+  }
+}
