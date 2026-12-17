@@ -1,7 +1,7 @@
 {
   "name": "airside-sh",
   "displayName": "airside.sh",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Cloud environments for your agents: fresh Linux machines Claude drives over MCP, plus a skill that fans a task out across subagents, one environment and one pull request per part.",
   "author": {
     "name": "BLOXSO.ME LTD",

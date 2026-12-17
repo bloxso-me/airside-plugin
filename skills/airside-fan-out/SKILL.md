@@ -21,7 +21,7 @@ You finish when every part has a pull request or a stated failure, every environ
 ## 0. Before you start
 
 - You are in a local clone of a GitHub repository, and the local `git` and `gh` can push to it and open pull requests: `gh repo view <owner/name>` and `git push --dry-run origin HEAD:refs/heads/airside-check` both succeed. `gh auth status` alone is not enough, since a token can be valid without reaching this repository. If either fails, stop and tell the user why.
-- The `airside` MCP tools are allowed. Every subagent uses them, and a permission prompt stops it until someone answers. If calls to the Airside tools still ask for permission in this session, ask the user to allow them in their Claude Code settings: `"permissions": {"allow": ["mcp__plugin_airside-sh_airside"]}` when the server came with the Airside plugin (its tools are named `mcp__plugin_airside-sh_airside__*`), or `"mcp__airside"` when it was added with `claude mcp add` (tools named `mcp__airside__*`).
+- The Airside tools the fan-out uses are allowed: `env_open`, `git_clone`, `env_exec`, `env_start`, `env_job`, `env_sync`, `env_list` and `env_close`. Every subagent uses them, and a permission prompt stops it until someone answers. If calls to them still ask for permission in this session, ask the user whether to allow those eight tools in their Claude Code settings, naming each one: `mcp__plugin_airside-sh_airside__<tool>` when the server came with the Airside plugin, or `mcp__airside__<tool>` when it was added with `claude mcp add`. Do not suggest allowing the whole server or turning permission checks off. If the user would rather answer prompts, run the subagents in the foreground.
 
 ## 1. Try the repository once
 

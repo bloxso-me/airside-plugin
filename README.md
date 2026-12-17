@@ -20,11 +20,22 @@ Then run `/mcp`, choose **plugin:airside-sh:airside**, select **Authenticate** a
 
 If you already added the server with `claude mcp add ... airside https://airside.sh/mcp`, remove that copy (`claude mcp remove airside`) so Claude Code does not connect twice. If you installed the skill by hand, remove `~/.claude/skills/airside-fan-out` too.
 
-For a fan-out to run without stopping, its subagents must be allowed to call the tools. Add the server to `permissions.allow` in `~/.claude/settings.json`:
+Claude Code asks before each Airside tool call, as it does for any MCP server; answer the prompts as they come. A fan-out's subagents can run in the background, where nobody sees a prompt, so for a fan-out to run unattended you can allow the eight tools it uses, and only those, in `~/.claude/settings.json`:
 
 ```json
-{ "permissions": { "allow": ["mcp__plugin_airside-sh_airside"] } }
+{ "permissions": { "allow": [
+    "mcp__plugin_airside-sh_airside__env_open",
+    "mcp__plugin_airside-sh_airside__git_clone",
+    "mcp__plugin_airside-sh_airside__env_exec",
+    "mcp__plugin_airside-sh_airside__env_start",
+    "mcp__plugin_airside-sh_airside__env_job",
+    "mcp__plugin_airside-sh_airside__env_sync",
+    "mcp__plugin_airside-sh_airside__env_list",
+    "mcp__plugin_airside-sh_airside__env_close"
+] } }
 ```
+
+The subagents also run `git push` and `gh pr create` on your machine; those follow your own settings for the Bash tool.
 
 To let Airside push branches and open pull requests, install the Airside GitHub App on the repositories you want it to reach; the dashboard at [airside.sh](https://airside.sh) links to it after you sign in.
 
