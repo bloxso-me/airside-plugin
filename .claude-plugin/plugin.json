@@ -1,8 +1,8 @@
 {
   "name": "airside-sh",
   "displayName": "airside.sh",
-  "version": "0.2.2",
-  "description": "Cloud environments for your agents: fresh Linux machines Claude drives over MCP, plus a skill that fans a task out across subagents, one environment and one pull request per part.",
+  "version": "0.3.0",
+  "description": "Cloud machines for Claude: fresh Debian Linux machines Claude drives over MCP to clone a repository, run installs, builds and tests, and open a pull request.",
   "author": {
     "name": "BLOXSO.ME LTD",
     "email": "support@airside.sh",
@@ -15,9 +15,8 @@
     "cloud",
     "environments",
     "sandbox",
-    "subagents",
-    "parallel",
-    "fan-out",
+    "linux",
+    "ci",
     "mcp"
   ],
   "icon": "./.claude-plugin/icon.png",

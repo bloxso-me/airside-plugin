@@ -1,6 +1,6 @@
 {
   "name": "airside",
-  "description": "Airside: cloud environments for your agents.",
+  "description": "Airside: cloud machines for Claude.",
   "owner": {
     "name": "BLOXSO.ME LTD",
     "email": "support@airside.sh"
@@ -9,7 +9,7 @@
     {
       "name": "airside-sh",
       "source": "./",
-      "description": "The Airside MCP server (cloud environments for your agents) and the airside-fan-out skill.",
+      "description": "The Airside MCP server: cloud machines for Claude.",
       "category": "development",
       "homepage": "https://airside.sh"
     }
