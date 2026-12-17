@@ -1,6 +1,6 @@
 ---
 name: airside-fan-out
-description: Fan out a coding task across subagents, one local worktree, one Airside cloud environment and one pull request per part, with installs, builds and tests running in the cloud. Use only when the user asks to fan a task out, run its parts in parallel, or split it into one pull request per part (for example many modules, packages, tests, migrations or tickets in one GitHub repository). Not for running one task in a single Airside environment: the server's own instructions cover that.
+description: "Fan out a coding task across subagents, one local worktree, one Airside cloud environment and one pull request per part, with installs, builds and tests running in the cloud. Use only when the user asks to fan a task out, run its parts in parallel, or split it into one pull request per part (for example many modules, packages, tests, migrations or tickets in one GitHub repository). Not for running one task in a single Airside environment: the server's own instructions cover that."
 ---
 
 # Fan out with Airside
@@ -21,7 +21,7 @@ You finish when every part has a pull request or a stated failure, every environ
 ## 0. Before you start
 
 - You are in a local clone of a GitHub repository, and the local `git` and `gh` can push to it and open pull requests: `gh repo view <owner/name>` and `git push --dry-run origin HEAD:refs/heads/airside-check` both succeed. `gh auth status` alone is not enough, since a token can be valid without reaching this repository. If either fails, stop and tell the user why.
-- The `airside` MCP tools are allowed. Every subagent uses them, and a permission prompt stops it until someone answers. If calls to the Airside tools still ask for permission in this session, ask the user to allow them in their Claude Code settings: `"permissions": {"allow": ["mcp__plugin_airside_airside"]}` when the server came with the Airside plugin (its tools are named `mcp__plugin_airside_airside__*`), or `"mcp__airside"` when it was added with `claude mcp add` (tools named `mcp__airside__*`).
+- The `airside` MCP tools are allowed. Every subagent uses them, and a permission prompt stops it until someone answers. If calls to the Airside tools still ask for permission in this session, ask the user to allow them in their Claude Code settings: `"permissions": {"allow": ["mcp__plugin_airside-sh_airside"]}` when the server came with the Airside plugin (its tools are named `mcp__plugin_airside-sh_airside__*`), or `"mcp__airside"` when it was added with `claude mcp add` (tools named `mcp__airside__*`).
 
 ## 1. Try the repository once
 

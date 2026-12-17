@@ -13,17 +13,17 @@ In Claude Code:
 
 ```sh
 claude plugin marketplace add bloxso-me/airside-plugin
-claude plugin install airside@airside
+claude plugin install airside-sh@airside
 ```
 
-Then run `/mcp`, choose **plugin:airside:airside**, select **Authenticate** and sign in with GitHub in the browser. New accounts get a launch credit; see [airside.sh](https://airside.sh) for prices.
+Then run `/mcp`, choose **plugin:airside-sh:airside**, select **Authenticate** and sign in with GitHub in the browser. New accounts get a launch credit; see [airside.sh](https://airside.sh) for prices.
 
 If you already added the server with `claude mcp add ... airside https://airside.sh/mcp`, remove that copy (`claude mcp remove airside`) so Claude Code does not connect twice. If you installed the skill by hand, remove `~/.claude/skills/airside-fan-out` too.
 
 For a fan-out to run without stopping, its subagents must be allowed to call the tools. Add the server to `permissions.allow` in `~/.claude/settings.json`:
 
 ```json
-{ "permissions": { "allow": ["mcp__plugin_airside_airside"] } }
+{ "permissions": { "allow": ["mcp__plugin_airside-sh_airside"] } }
 ```
 
 To let Airside push branches and open pull requests, install the Airside GitHub App on the repositories you want it to reach; the dashboard at [airside.sh](https://airside.sh) links to it after you sign in.
